@@ -1,0 +1,79 @@
+# JUGGLE – PAYMENT SUPPORT POLICY
+
+## 1. Overview
+Juggle provides multiple secure payment options to make online shopping convenient for customers.
+
+## 2. Accepted Payment Methods
+Customers can pay using:
+- UPI
+- Debit Cards
+- Credit Cards
+- Net Banking
+- Cash on Delivery (COD), where available
+
+## 3. Payment Confirmation
+- An order is confirmed after successful payment authorization or COD order confirmation.
+- Customers receive an order confirmation message after successful placement.
+- If payment is pending, customers should check their payment application or bank account.
+
+## 4. Failed Transactions
+A payment may fail due to:
+- Insufficient account balance.
+- Incorrect payment details.
+- Bank server issues.
+- Network connectivity problems.
+- Payment gateway errors.
+- Transaction limits.
+
+Customers should:
+1. Check their bank or payment application.
+2. Verify whether money was deducted.
+3. Avoid making repeated payments until the transaction status is clear.
+4. Contact customer support if the issue continues.
+
+## 5. Money Deducted but Order Not Confirmed
+If money is deducted but the order is not confirmed:
+- Customers should not immediately place another order.
+- They should save their transaction reference number.
+- They should contact customer support with the transaction details.
+- The support team will investigate the transaction.
+- Eligible refunds will be processed according to the refund policy.
+
+## 6. Refund for Failed Payments
+- Eligible failed-payment refunds are generally processed within 5–7 business days.
+- The actual credit time depends on the bank or payment provider.
+- Customers should contact support if the refund is not received within the expected period.
+
+## 7. Cash on Delivery
+- COD is available only for eligible products and serviceable locations.
+- Customers should keep the required payment amount ready at delivery.
+- COD availability may vary by order and PIN code.
+
+## 8. Payment Security
+- Juggle uses secure payment processing.
+- Customers should never share their UPI PIN, OTP, CVV, password, or banking credentials with anyone.
+- Juggle support representatives will never ask customers to disclose these confidential details.
+
+## 9. Duplicate Payments
+If a customer is charged more than once for the same order:
+- The customer should retain all transaction reference numbers.
+- The issue should be reported to customer support.
+- The team will investigate and process eligible refunds.
+
+## 10. Customer Support
+For payment-related assistance:
+
+Email: support@juggle.example
+
+Customers should provide:
+- Order ID, if available.
+- Transaction reference number.
+- Payment method.
+- Brief description of the issue.
+
+Customers must never share their passwords, OTPs, UPI PINs, or CVVs.
+
+## 11. Important Guidelines
+- The chatbot must never request confidential banking credentials.
+- The chatbot must not claim a refund has been processed without verified information.
+- If transaction information is unavailable, the chatbot must direct the customer to support.

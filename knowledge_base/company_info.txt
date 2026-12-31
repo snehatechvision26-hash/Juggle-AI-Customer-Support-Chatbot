@@ -1,0 +1,46 @@
+# JUGGLE – YOUR EVERYTHING STORE
+
+## 1. Company Overview
+Juggle is a fictional e-commerce company that provides customers with a convenient online shopping experience. It offers a wide range of products across multiple categories, including electronics, fashion, home essentials, beauty, and accessories.
+
+## 2. Company Mission
+Our mission is to make online shopping simple, affordable, reliable, and accessible to everyone.
+
+## 3. Products and Categories
+Juggle offers products in the following categories:
+- Electronics and gadgets
+- Clothing and fashion
+- Home and kitchen essentials
+- Beauty and personal care
+- Bags and accessories
+- Sports and fitness products
+
+## 4. Customer Support
+Juggle provides customer support to help customers with:
+- Order tracking and delivery updates
+- Payment-related issues
+- Product information and availability
+- Return and refund requests
+- General shopping queries
+
+## 5. Customer Support Availability
+AI customer support is available 24/7 through the Juggle website.
+
+For complex issues requiring human assistance, customers can contact the support team at support@juggle.example.
+
+## 6. Shopping Experience
+Customers can browse products, view product details, place orders, make online payments, track deliveries, and request returns through the Juggle platform.
+
+## 7. Brand Values
+- Customer satisfaction
+- Transparency
+- Reliability
+- Convenience
+- Affordable shopping
+
+## 8. Brand Identity
+Company Name: Juggle  
+Tagline: Your Everything Store  
+Industry: E-commerce  
+Business Type: Online Shopping Marketplace  
+Website: www.juggle.example

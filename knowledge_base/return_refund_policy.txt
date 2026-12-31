@@ -1,0 +1,81 @@
+# JUGGLE – RETURN AND REFUND POLICY
+
+## 1. Overview
+Juggle aims to provide customers with a satisfactory shopping experience. Customers can request returns and refunds for eligible products according to this policy.
+
+## 2. Return Eligibility
+- Eligible products can be returned within 7 days of delivery.
+- Products must be unused and in their original condition.
+- Original packaging, accessories, and tags should be included wherever applicable.
+- A valid Order ID or proof of purchase is required.
+
+## 3. Non-Returnable Products
+Certain products may not be eligible for return, including:
+- Personal care and hygiene products once opened.
+- Products damaged due to customer misuse.
+- Items specifically marked as non-returnable.
+- Products without valid proof of purchase.
+
+## 4. How to Request a Return
+Customers can follow these steps:
+
+1. Contact Juggle customer support.
+2. Provide the Order ID.
+3. Explain the reason for the return.
+4. Share photographs if the product is damaged or incorrect.
+5. Wait for return eligibility verification.
+6. Follow the instructions provided by the support team.
+
+## 5. Damaged or Incorrect Products
+If a customer receives a damaged, defective, or incorrect product:
+- The issue should be reported to customer support.
+- Customers should provide photographs where requested.
+- The support team will review the complaint.
+- Eligible cases may receive a replacement or refund according to the policy.
+
+## 6. Refund Eligibility
+Refunds may be issued in the following situations:
+- An eligible returned product is approved.
+- An order is cancelled successfully.
+- A payment is deducted but the order is not confirmed.
+- A duplicate payment is verified.
+- A product is confirmed to be damaged or incorrect and qualifies for a refund.
+
+## 7. Refund Processing Time
+- Approved refunds are generally processed within 5–7 business days.
+- The amount is refunded through the original payment method wherever applicable.
+- Actual credit time may vary depending on the bank or payment provider.
+- Cash on Delivery refunds require separate verification and refund arrangements.
+
+## 8. Return Status
+Customers can contact support with their Order ID to check the status of a return request.
+
+The chatbot must not claim that a return has been approved or completed without verified information.
+
+## 9. Order Cancellation
+- Orders may be cancelled before shipment.
+- Cancellation may not be available after dispatch.
+- Eligible prepaid orders will be refunded according to the refund policy.
+
+## 10. Exchange Policy
+- Exchanges are subject to product availability.
+- The requested replacement must meet the applicable eligibility conditions.
+- Customers should contact support to initiate an exchange request.
+
+## 11. Customer Support
+For return and refund assistance:
+
+Email: support@juggle.example
+
+Customers should provide:
+- Order ID.
+- Product name.
+- Reason for return or refund.
+- Supporting photographs, if required.
+
+## 12. Important Guidelines
+- Return and refund requests are subject to verification.
+- Refund timelines are estimates.
+- The chatbot must not guarantee approval before verification.
+- The chatbot must not invent return or refund statuses.
+- Customers should never share OTPs, passwords, CVVs, or UPI PINs.

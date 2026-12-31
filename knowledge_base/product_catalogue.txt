@@ -1,0 +1,113 @@
+# JUGGLE – PRODUCT CATALOGUE
+
+All products, prices, specifications, and stock details below are fictional and created for the Juggle chatbot project. Prices are in Indian Rupees (INR).
+
+## 1. ELECTRONICS
+
+### Product 1: Juggle AirBuds Pro
+- Product ID: EL101
+- Category: Electronics
+- Price: ₹2,499
+- Features: Wireless Bluetooth earbuds, noise cancellation, touch controls.
+- Battery Life: Up to 30 hours with charging case.
+- Availability: In Stock
+
+### Product 2: Juggle SmartWatch X
+- Product ID: EL102
+- Category: Electronics
+- Price: ₹3,999
+- Features: Heart-rate monitoring, fitness tracking, sleep tracking, notifications.
+- Display: 1.8-inch touchscreen.
+- Availability: In Stock
+
+### Product 3: Juggle PowerBank 20000
+- Product ID: EL103
+- Category: Electronics
+- Price: ₹1,799
+- Features: 20,000 mAh capacity, fast charging, dual USB output.
+- Availability: In Stock
+
+## 2. FASHION
+
+### Product 4: Classic Cotton T-Shirt
+- Product ID: FA101
+- Category: Fashion
+- Price: ₹599
+- Features: 100% cotton, regular fit, available in multiple colours.
+- Sizes: S, M, L, XL.
+- Availability: In Stock
+
+### Product 5: Urban Casual Hoodie
+- Product ID: FA102
+- Category: Fashion
+- Price: ₹1,299
+- Features: Comfortable fabric, hooded design, front pocket.
+- Sizes: S, M, L, XL.
+- Availability: In Stock
+
+### Product 6: Everyday Sneakers
+- Product ID: FA103
+- Category: Fashion
+- Price: ₹1,999
+- Features: Lightweight design, cushioned sole, casual style.
+- Sizes: 6, 7, 8, 9, 10.
+- Availability: In Stock
+
+## 3. HOME AND KITCHEN
+
+### Product 7: Juggle Electric Kettle
+- Product ID: HK101
+- Category: Home and Kitchen
+- Price: ₹999
+- Features: 1.5-litre capacity, automatic shut-off, stainless-steel body.
+- Availability: In Stock
+
+### Product 8: Compact Storage Organizer
+- Product ID: HK102
+- Category: Home and Kitchen
+- Price: ₹499
+- Features: Multipurpose storage, lightweight design, durable material.
+- Availability: In Stock
+
+## 4. BEAUTY AND PERSONAL CARE
+
+### Product 9: Daily Care Face Wash
+- Product ID: BP101
+- Category: Beauty and Personal Care
+- Price: ₹249
+- Features: Gentle cleansing formula, suitable for daily use.
+- Quantity: 100 ml.
+- Availability: In Stock
+
+### Product 10: Hydrating Body Lotion
+- Product ID: BP102
+- Category: Beauty and Personal Care
+- Price: ₹349
+- Features: Moisturizing formula, lightweight texture.
+- Quantity: 200 ml.
+- Availability: In Stock
+
+## 5. BAGS AND ACCESSORIES
+
+### Product 11: Urban Laptop Backpack
+- Product ID: BA101
+- Category: Bags and Accessories
+- Price: ₹1,499
+- Features: Laptop compartment, water-resistant fabric, multiple pockets.
+- Capacity: 25 litres.
+- Availability: In Stock
+
+### Product 12: Classic Analog Watch
+- Product ID: BA102
+- Category: Bags and Accessories
+- Price: ₹1,799
+- Features: Analog display, adjustable strap, water-resistant design.
+- Availability: In Stock
+
+## PRODUCT INFORMATION GUIDELINES
+
+1. Customers can search for products using their names, IDs, or categories.
+2. Product prices are listed in Indian Rupees (INR).
+3. Product availability should be confirmed using the latest catalogue information.
+4. The chatbot must not invent product specifications or prices.
+5. If a requested product is not listed, the chatbot should inform the customer that the information is unavailable.

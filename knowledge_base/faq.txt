@@ -1,0 +1,117 @@
+# JUGGLE – FREQUENTLY ASKED QUESTIONS (FAQ)
+
+This document contains common customer questions and their answers for Juggle – Your Everything Store.
+
+## A. GENERAL QUESTIONS
+
+**Q1. What is Juggle?**  
+Juggle is an online shopping platform offering electronics, fashion, home essentials, beauty products, and accessories.
+
+**Q2. How can I shop on Juggle?**  
+You can browse products, select your preferred items, add them to your cart, and complete your purchase through the checkout process.
+
+**Q3. Does Juggle offer different product categories?**  
+Yes. Juggle offers electronics, fashion, home and kitchen products, beauty and personal care items, and bags and accessories.
+
+**Q4. Is customer support available 24/7?**  
+Yes. Juggle's AI customer support assistant is available 24/7.
+
+**Q5. How can I contact customer support?**  
+You can contact our support team at support@juggle.example for assistance with complex issues.
+
+## B. ORDER AND DELIVERY QUESTIONS
+
+**Q6. How can I track my order?**  
+You can track your order using your Order ID through the order-tracking facility.
+
+**Q7. Where can I find my Order ID?**  
+Your Order ID is provided in your order confirmation message or email.
+
+**Q8. How long does delivery take?**  
+Standard delivery generally takes 3–7 business days after order confirmation.
+
+**Q9. Can I cancel my order?**  
+Orders can be cancelled before they are shipped. Once shipped, cancellation may not be available.
+
+**Q10. What should I do if my order is delayed?**  
+Contact customer support with your Order ID so the team can help investigate the delay.
+
+**Q11. Can I change my delivery address after placing an order?**  
+Address changes may be possible before the order is shipped. Contact customer support as soon as possible.
+
+**Q12. Does Juggle provide free delivery?**  
+Yes. Standard delivery is free for orders above ₹999. Orders of ₹999 or less have a ₹49 delivery charge.
+
+**Q13. Does Juggle deliver to all locations in India?**  
+Delivery availability depends on the serviceability of your PIN code.
+
+## C. PAYMENT QUESTIONS
+
+**Q14. Which payment methods are accepted?**  
+Juggle supports UPI, debit cards, credit cards, net banking, and Cash on Delivery (COD) at eligible locations.
+
+**Q15. What should I do if my payment fails?**  
+Check your bank or payment application for the transaction status. If money was deducted, contact customer support with the transaction details.
+
+**Q16. What happens if money is deducted but my order is not confirmed?**  
+Contact customer support with your transaction reference. The payment will be investigated, and eligible refunds will be processed.
+
+**Q17. How long does a payment refund take?**  
+Payment-related refunds generally take 5–7 business days after approval, depending on the bank or payment provider.
+
+**Q18. Is Cash on Delivery available?**  
+COD is available for eligible products and delivery locations.
+
+**Q19. Is online payment safe on Juggle?**  
+Juggle uses secure payment processing to protect customer payment information.
+
+## D. RETURN AND REFUND QUESTIONS
+
+**Q20. Can I return a product?**  
+Yes. Eligible products can be returned within 7 days of delivery, subject to the return policy.
+
+**Q21. How can I request a return?**  
+Contact customer support with your Order ID and reason for returning the product.
+
+**Q22. Can I return a damaged product?**  
+Yes. Report the damage to customer support and provide supporting photographs where requested.
+
+**Q23. How long does a refund take?**  
+Approved refunds are generally processed within 5–7 business days after approval.
+
+**Q24. Can I exchange a product?**  
+Exchange requests are subject to product availability and eligibility.
+
+**Q25. Are all products eligible for return?**  
+No. Certain products may be excluded from returns for hygiene, safety, or other policy reasons.
+
+## E. PRODUCT QUESTIONS
+
+**Q26. How can I find product details?**  
+You can search using the product name or Product ID. The chatbot can provide available specifications, features, and prices.
+
+**Q27. Are product prices displayed in Indian Rupees?**  
+Yes. All product prices in the Juggle catalogue are displayed in INR (₹).
+
+**Q28. How can I check product availability?**  
+Search for the product by name or Product ID. The chatbot can check the availability information in the product catalogue.
+
+**Q29. What if a product is out of stock?**  
+The chatbot will inform you if the product is marked out of stock in the available catalogue.
+
+**Q30. Can I get recommendations for products?**  
+Yes. You can tell the chatbot your requirements, budget, and preferred category to receive relevant product suggestions.
+
+## F. CHATBOT AND ACCOUNT QUESTIONS
+
+**Q31. What can the Juggle AI assistant help me with?**  
+It can answer questions about orders, payments, returns, refunds, delivery, products, and general company information.
+
+**Q32. Can the chatbot provide my actual order status?**  
+The chatbot can help with order-related queries. To retrieve a real order status, it requires access to the relevant order information. If that information is unavailable, it will direct you to customer support.
+
+**Q33. What should I do if the chatbot cannot answer my question?**  
+You can contact the Juggle customer support team at support@juggle.example.
+
+**Q34. Does the chatbot operate 24/7?**  
+Yes. The AI customer support assistant is designed to be available 24 hours a day, 7 days a week.
