@@ -2,6 +2,11 @@
 
 **Your Everything Store**
 
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
+![AI](https://img.shields.io/badge/AI-Google%20Gemini-purple)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
 Juggle AI is an AI-powered customer support chatbot developed for a fictional e-commerce platform called Juggle. It helps customers get information about products, orders, payments, shipping, returns and refunds through a conversational interface.
 
 ## 📌 Problem Statement
@@ -86,7 +91,7 @@ Cosine Similarity measures the similarity between the customer's query vector an
 
 It helps identify relevant text chunks for response generation.
 
-### 4. Natural Language Processing
+### 4. Natural Language Processing (NLP)
 
 The chatbot processes customer queries and retrieves information based on their textual content.
 
@@ -135,7 +140,7 @@ The chatbot processes customer queries and retrieves information based on their 
 ## 📂 Project Structure
 
 ```text
-Juggle-AI-Customer-Support/
+juggle-ai-customer-support-chatbot/
 │
 ├── app.py
 ├── chatbot.py
@@ -153,6 +158,11 @@ Juggle-AI-Customer-Support/
 │   └── return_refund_policy.txt
 │
 ├── screenshots/
+│   ├── greeting.png
+│   ├── Juggle AI – Trending Products.png
+│   ├── payment_support.png
+│   ├── return_refund.png
+│   └── product_information.png
 │
 ├── .env.example
 ├── .gitignore
@@ -186,13 +196,13 @@ The FAQ document contains more than 30 frequently asked questions.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/snehatechvision26-hash/juggle-ai-customer-support-chatbot.git
 ```
 
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd Juggle-AI-Customer-Support
+cd juggle-ai-customer-support-chatbot
 ```
 
 ### Step 3: Create a Virtual Environment
@@ -239,19 +249,41 @@ The application will open in your browser.
 
 ## 🖥️ Application Screenshots
 
-Screenshots of the chatbot demonstrating its five mandatory functionalities will be added here.
+### 1. Customer Greeting
 
-1. Customer Greeting
-2. Order Support
-3. Payment Support
-4. Return and Refund Support
-5. Product Information
+![Customer Greeting](screenshots/greeting.png)
+
+### 2. Trending Products
+
+![Trending Products](screenshots/Juggle%20AI%20%E2%80%93%20Trending%20Products.png)
+
+### 3. Payment Support
+
+![Payment Support](screenshots/payment_support.png)
+
+### 4. Return and Refund Support
+
+![Return and Refund Support](screenshots/return_refund.png)
+
+### 5. Product Information
+
+![Product Information](screenshots/product_information.png)
+
+## 🎬 Project Demonstration
+
+Watch Juggle AI in action!
+
+The video demonstration showcases the chatbot's interface, AI-powered conversations and key customer support functionalities.
+
+**▶ [Watch the Complete Project Demo on Loom](https://www.loom.com/share/ed0b0daaa6dd4efea95ffefa6e98c0ab)**
 
 ## 🚀 Deployment
 
-**Live Application:** To be added.
+Juggle AI is deployed using Streamlit Community Cloud.
 
-The application will be deployed using Streamlit Community Cloud.
+**🌐 Live Application:** [Launch Juggle AI](https://juggle-ai-customer-support.streamlit.app/)
+
+The application is publicly accessible through its Streamlit deployment URL.
 
 ## 🔐 Security Considerations
 
@@ -289,6 +321,8 @@ The application will be deployed using Streamlit Community Cloud.
 **Interface:** Streamlit
 
 **AI Integration:** Google Gemini API
+
+**GitHub Repository:** [Juggle AI – GitHub](https://github.com/snehatechvision26-hash/juggle-ai-customer-support-chatbot)
 
 ## 📄 Disclaimer
 
